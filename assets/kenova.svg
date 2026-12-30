@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 182" width="840" height="182" role="img" aria-label="Kenova · K-NET — Django   ·   MySQL   ·   Bootstrap">
+<title>Kenova · K-NET — Django   ·   MySQL   ·   Bootstrap</title>
+<defs>
+<radialGradient id="bg" cx="82%" cy="53%" r="77%"><stop stop-color="#8bdfff" stop-opacity=".19"/><stop offset=".63" stop-color="#122940" stop-opacity=".13"/><stop offset="1" stop-color="#050c17" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal"><stop stop-color="#142335"/><stop offset=".14" stop-color="#607b8a"/><stop offset=".19" stop-color="#223949"/><stop offset=".7" stop-color="#060e1e"/><stop offset=".97" stop-color="#426170"/><stop offset="1" stop-color="#7495a9"/></linearGradient>
+<linearGradient id="glass" x1=".15" y1="0" x2=".7" y2="1"><stop stop-color="#8bdfff" stop-opacity=".72"/><stop offset=".44" stop-color="#8bdfff" stop-opacity=".14"/><stop offset="1" stop-color="#8bdfff" stop-opacity=".38"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".92" fill="#8bdfff" opacity=".22"/></pattern>
+<clipPath id="clip"><rect width="840" height="182" rx="14"/></clipPath>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+.hover {animation:lift 5s ease-in-out infinite}
+.glow {animation:shine 4s ease-in-out infinite}
+.ray {animation:run 5s linear infinite}
+}
+@keyframes lift {0%,100% {transform:translateY(2px)} 50% {transform:translateY(-5px)}}
+@keyframes shine {0%,100% {opacity:.47} 50% {opacity:1}}
+@keyframes run {to {stroke-dashoffset:-180}}
+</style>
+
+</defs>
+<g clip-path="url(#clip)">
+<rect width="840" height="182" fill="#040e19"/>
+<rect width="840" height="182" fill="url(#bg)"/>
+<rect x="462" width="840" height="182" fill="url(#dots)"/><text x="34" y="43" font-family="Consolas,monospace" font-weight="700" font-size="15" text-anchor="start" fill="#8bdfff" letter-spacing="1.3">02   /   BACKEND</text>
+<text x="34" y="101" font-family="Arial,sans-serif" font-weight="700" font-size="41" text-anchor="start" fill="#f5f9ff">Kenova · K-NET</text>
+<text x="34" y="144" font-family="Arial,sans-serif" font-weight="500" font-size="18" text-anchor="start" fill="#b2c6d9">Django   ·   MySQL   ·   Bootstrap</text>
+<g transform="translate(593 22) scale(0.9)"><path d="M20 96v31a74 25 0 0 0 148 0v-31" fill="url(#metal)" stroke="#63889d"/><ellipse cx="94" cy="96" rx="74" ry="24" fill="#162b44" stroke="#8bdfff" stroke-width="1.6"/><path d="M21 120a73 24 0 0 0 146 0" fill="none" stroke="#8bdfff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="glow"/><circle cx="44" cy="123" r="4" fill="#8bdfff" opacity=".13"/><circle cx="44" cy="123" r="2" fill="#8bdfff"/><path d="M20 60v31a74 25 0 0 0 148 0v-31" fill="url(#metal)" stroke="#63889d"/><ellipse cx="94" cy="60" rx="74" ry="24" fill="#162b44" stroke="#8bdfff" stroke-width="1.6"/><path d="M21 84a73 24 0 0 0 146 0" fill="none" stroke="#8bdfff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="glow"/><circle cx="44" cy="87" r="4" fill="#8bdfff" opacity=".13"/><circle cx="44" cy="87" r="2" fill="#8bdfff"/><path d="M20 24v31a74 25 0 0 0 148 0v-31" fill="url(#metal)" stroke="#63889d"/><ellipse cx="94" cy="24" rx="74" ry="24" fill="#162b44" stroke="#8bdfff" stroke-width="1.6"/><path d="M21 48a73 24 0 0 0 146 0" fill="none" stroke="#8bdfff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="glow"/><circle cx="44" cy="51" r="4" fill="#8bdfff" opacity=".13"/><circle cx="44" cy="51" r="2" fill="#8bdfff"/><ellipse cx="94" cy="24" rx="66" ry="20" fill="url(#glass)"/><g class="hover"><path d="M168 35Q196 52 219 53V93Q216 131 168 150Q123 131 117 93V53Q142 51 168 35Z" fill="#05172b" stroke="#80c8fe" stroke-width="3"/><path d="M168 42 Q195 57 212 59V93Q208 125 168 143Q128 124 124 93V59Q147 55 168 42Z" fill="url(#glass)" stroke="#bfedff"/><path d="M144 90l16 16 34-38" fill="none" stroke="#e1fcff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /></g></g>
+</g>
+</svg>

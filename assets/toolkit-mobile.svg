@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 514" width="460" height="514" role="img" aria-label="Languages, applied AI, backend, frontend and data tools">
+<title>Languages, applied AI, backend, frontend and data tools</title>
+<defs>
+<radialGradient id="bg" cx="82%" cy="53%" r="77%"><stop stop-color="#8bdfff" stop-opacity=".19"/><stop offset=".63" stop-color="#122940" stop-opacity=".13"/><stop offset="1" stop-color="#050c17" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal"><stop stop-color="#142335"/><stop offset=".14" stop-color="#607b8a"/><stop offset=".19" stop-color="#223949"/><stop offset=".7" stop-color="#060e1e"/><stop offset=".97" stop-color="#426170"/><stop offset="1" stop-color="#7495a9"/></linearGradient>
+<linearGradient id="glass" x1=".15" y1="0" x2=".7" y2="1"><stop stop-color="#8bdfff" stop-opacity=".72"/><stop offset=".44" stop-color="#8bdfff" stop-opacity=".14"/><stop offset="1" stop-color="#8bdfff" stop-opacity=".38"/></linearGradient>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".92" fill="#8bdfff" opacity=".22"/></pattern>
+<clipPath id="clip"><rect width="460" height="514" rx="14"/></clipPath>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+.hover {animation:lift 5s ease-in-out infinite}
+.glow {animation:shine 4s ease-in-out infinite}
+.ray {animation:run 5s linear infinite}
+}
+@keyframes lift {0%,100% {transform:translateY(2px)} 50% {transform:translateY(-5px)}}
+@keyframes shine {0%,100% {opacity:.47} 50% {opacity:1}}
+@keyframes run {to {stroke-dashoffset:-180}}
+</style>
+
+</defs>
+<g clip-path="url(#clip)">
+<rect width="460" height="514" fill="#040e19"/>
+<rect width="460" height="514" fill="url(#bg)"/>
+<g transform="translate(19 24) scale(1)"><rect x="1" y="4" width="50" height="48" rx="13" fill="url(#metal)"/><rect x="1" y="1" width="50" height="48" rx="13" fill="#79f8d9" fill-opacity=".13" stroke="#79f8d9" stroke-opacity=".65"/><path d="M19 18l-9 8 9 8M33 18l9 8-9 8M29 14l-6 24" fill="none" stroke="#79f8d9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="88" y="37" font-family="Arial,sans-serif" font-weight="700" font-size="20" text-anchor="start" fill="#79f8d9">Languages</text>
+<text x="88" y="64" font-family="Arial,sans-serif" font-weight="500" font-size="18" text-anchor="start" fill="#f5f9ff">Python, JavaScript, SQL, Java</text>
+<path d="M24 108H436" fill="none" stroke="#1c3442" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(19 124) scale(1)"><rect x="1" y="4" width="50" height="48" rx="13" fill="url(#metal)"/><rect x="1" y="1" width="50" height="48" rx="13" fill="#c3afff" fill-opacity=".13" stroke="#c3afff" stroke-opacity=".65"/><path d="M26 8Q27 25 42 26Q27 27 26 44Q25 27 10 26Q25 25 26 8ZM37 10v8M33 14h8" fill="none" stroke="#c3afff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="88" y="137" font-family="Arial,sans-serif" font-weight="700" font-size="20" text-anchor="start" fill="#c3afff">Applied AI</text>
+<text x="88" y="164" font-family="Arial,sans-serif" font-weight="500" font-size="18" text-anchor="start" fill="#f5f9ff">LangChain, Agno, OpenAI API,</text>
+<text x="88" y="187" font-family="Arial,sans-serif" font-weight="500" font-size="18" text-anchor="start" fill="#f5f9ff">Hugging Face, Streamlit</text>
+<path d="M24 208H436" fill="none" stroke="#1c3442" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(19 224) scale(1)"><rect x="1" y="4" width="50" height="48" rx="13" fill="url(#metal)"/><rect x="1" y="1" width="50" height="48" rx="13" fill="#8bdfff" fill-opacity=".13" stroke="#8bdfff" stroke-opacity=".65"/><path d="M12 13h28v11H12ZM12 29h28v11H12ZM17 18h3M17 34h3" fill="none" stroke="#8bdfff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="88" y="237" font-family="Arial,sans-serif" font-weight="700" font-size="20" text-anchor="start" fill="#8bdfff">Backend</text>
+<text x="88" y="264" font-family="Arial,sans-serif" font-weight="500" font-size="18" text-anchor="start" fill="#f5f9ff">FastAPI, Django, Node.js, Express</text>
+<path d="M24 308H436" fill="none" stroke="#1c3442" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(19 324) scale(1)"><rect x="1" y="4" width="50" height="48" rx="13" fill="url(#metal)"/><rect x="1" y="1" width="50" height="48" rx="13" fill="#ffcb82" fill-opacity=".13" stroke="#ffcb82" stroke-opacity=".65"/><path d="M11 13h30v26H11ZM11 21h30M16 17h1M21 17h1M22 21v18" fill="none" stroke="#ffcb82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="88" y="337" font-family="Arial,sans-serif" font-weight="700" font-size="20" text-anchor="start" fill="#ffcb82">Frontend</text>
+<text x="88" y="364" font-family="Arial,sans-serif" font-weight="500" font-size="18" text-anchor="start" fill="#f5f9ff">React, HTML, CSS, Bootstrap</text>
+<path d="M24 408H436" fill="none" stroke="#1c3442" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><g transform="translate(19 424) scale(1)"><rect x="1" y="4" width="50" height="48" rx="13" fill="url(#metal)"/><rect x="1" y="1" width="50" height="48" rx="13" fill="#79f8d9" fill-opacity=".13" stroke="#79f8d9" stroke-opacity=".65"/><path d="M13 17a13 5 0 1 1 26 0a13 5 0 1 1-26 0v18a13 5 0 1 0 26 0V17M13 26a13 5 0 1 0 26 0" fill="none" stroke="#79f8d9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="88" y="437" font-family="Arial,sans-serif" font-weight="700" font-size="20" text-anchor="start" fill="#79f8d9">Data &amp; tools</text>
+<text x="88" y="464" font-family="Arial,sans-serif" font-weight="500" font-size="18" text-anchor="start" fill="#f5f9ff">MySQL, MongoDB, Git, Docker,</text>
+<text x="88" y="487" font-family="Arial,sans-serif" font-weight="500" font-size="18" text-anchor="start" fill="#f5f9ff">Airflow, Vercel</text>
+</g>
+</svg>

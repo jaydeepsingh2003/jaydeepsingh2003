@@ -15,103 +15,109 @@ I build Python APIs and AI search tools at **Palindrome Labs**. My document assi
 
 ## Selected work
 
-### Document assistant
-
-Ask a question about a file or request a summary. I used retrieval-augmented generation (RAG) for questions because a summary can easily leave out the one detail you need, like an application deadline.
-
+<p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/retrieval-mobile.svg">
-  <img src="./assets/retrieval.svg" width="100%" alt="Example with a fictional deadline. When is the application due? The assistant retrieves the passage ‘Applications close on 15 July’ and answers ‘15 July’.">
+  <img src="./assets/retrieval.svg" width="100%" alt="Document assistant · Python, LangChain, OpenAI API, Streamlit">
 </picture>
+</p>
 
-<details>
-<summary><strong>How the assistant finds an answer</strong></summary>
+**“When is the application due?”** A summary might skip the one date you need. I built a document assistant that lets you choose between a summary and a question about a specific detail.
 
-1. A user uploads a document and asks a question in Streamlit.
-2. The retriever finds relevant passages. For a deadline question, that might be a single sentence in the application instructions.
-3. LangChain sends those passages and the question to the OpenAI model. The user sees the answer in the same chat.
+For questions, I use **retrieval-augmented generation (RAG)**. The retriever searches the uploaded file for relevant passages. LangChain sends those passages and the question to the OpenAI model, then Streamlit displays the answer in the chat.
 
-</details>
+<p>
+<a href="https://kenova.net/"><picture>
+  <source media="(max-width: 600px)" srcset="./assets/kenova-mobile.svg">
+  <img src="./assets/kenova.svg" width="100%" alt="Kenova · K-NET · Django, MySQL, Bootstrap">
+</picture></a>
+</p>
 
-`Python` `LangChain` `OpenAI API` `Streamlit`
+At [Kenova ↗](https://kenova.net/), I built the **Django backend** and designed the MySQL schema for document management, loans, and scholarships. I used role-based permissions to limit access to administrative features.
 
-### [Kenova · K-NET ↗](https://kenova.net/)
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/search-mobile.svg">
+  <img src="./assets/search.svg" width="100%" alt="Web search agent · Python, Agno, DuckDuckGo, Streamlit">
+</picture>
+</p>
 
-I built the Django backend for document management, loans, and scholarships. I designed the MySQL schema for all three services and used role-based permissions to control who could access administrative features.
+What if the answer is on the web? I connected **Agno** to **DuckDuckGo** so the agent can search before it replies. The user asks a question and reads the answer in the same Streamlit chat.
 
-`Django` `MySQL` `Bootstrap`
+## More web projects
 
-### Web search agent
+<img src="./assets/gallery.png" width="100%" alt="Three miniature scenes representing Wanderlust, LumiPetals, and Cinevexia">
 
-I connected an Agno agent to DuckDuckGo so it can look up information before answering. Users ask questions and read the model’s replies in a Streamlit chat.
+**Wanderlust** · Property rentals<br>
+Guests can search listings and check availability. I built a host dashboard with Node.js, Express, and MySQL so owners can manage their properties.
 
-`Python` `Agno` `DuckDuckGo` `Streamlit`
+**[LumiPetals ↗](https://www.lumipetals.com/)** · Interactive invitations · [View code](https://github.com/jaydeepsingh2003/LumiPetals)<br>
+I built a site where people can personalize invitations for weddings, birthdays, and other celebrations.
 
-<details>
-<summary><strong>More projects</strong> · Wanderlust, LumiPetals, and Cinevexia</summary>
+**[Cinevexia ↗](https://cinevexia.vercel.app/)** · Film and TV discovery · [View code](https://github.com/jaydeepsingh2003/cinevexia)<br>
+I explored how to help viewers browse films and TV shows through a cinema-inspired interface.
 
-- **Wanderlust** lets guests search listings and check availability. Hosts manage properties through a dashboard I built with Node.js, Express, and MySQL.
-- **[LumiPetals ↗](https://www.lumipetals.com/)** lets people personalize interactive invitations for weddings, birthdays, and other celebrations. [Source code](https://github.com/jaydeepsingh2003/LumiPetals)
-- **[Cinevexia ↗](https://cinevexia.vercel.app/)** is my experiment in designing a cinema interface for browsing films and TV shows. [Source code](https://github.com/jaydeepsingh2003/cinevexia)
+## Can the assistant back up its answer?
 
-</details>
+My next experiment starts with the same deadline question and two different documents. Here’s how I’d expect the assistant to respond in each case.
 
-## What I’m exploring
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/test-cases-mobile.svg">
+  <img src="./assets/test-cases.svg" width="100%" alt="Planned test with fictional examples. If the document says applications close on 15 July, the answer should be 15 July. If it only explains how to apply, the assistant should say no deadline is given.">
+</picture>
+</p>
 
-**Can a reader trace each answer back to the document?** I’m designing a test for my assistant with two sets of questions. One has known answers in the files. The other asks for details the files never mention.
+**What I’ll measure** · How often retrieval finds the right passage, how often the passage supports the answer, and how often the assistant recognizes that the answer is missing.
 
-I’ll measure how often the retriever finds the right passage, how often that passage supports the answer, and how often the assistant correctly says it can’t find an answer.
-
-<details>
-<summary><strong>My plan for retrieval and permissions</strong></summary>
-
-- Store documents and access permissions in PostgreSQL behind a FastAPI service.
-- Limit retrieval to passages the signed-in user can read.
-- Show the passages alongside the answer or explain what evidence is missing.
-- Use LangGraph to pause for human approval before a tool changes any records.
-
-</details>
+**How I’ll handle access** · I plan to store documents and permissions in PostgreSQL and use FastAPI to restrict searches to passages the signed-in user can read. Each answer will show its supporting passages. If a tool needs to change a record, LangGraph will pause for human approval.
 
 ## Experience
 
-**Palindrome Labs · Freelance Software Developer**<br>
-Jun 2026 – Present · Remote
-
-I build Django REST APIs, optimize MySQL reporting queries, and develop tools for document analysis and web search.
-
-**Kodnest · Python Full Stack Development Intern**<br>
-Feb – May 2026 · Remote
-
-I traced API failures through application logs, fixed SQL queries, and wrote unit and integration tests for Python modules.
-
-**Infotact Solutions · Web Development Intern**<br>
-Jul – Oct 2025 · Remote
-
-I built reusable React components and Express APIs, connected web applications to language models, and deployed full-stack applications.
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/experience-mobile.svg">
+  <img src="./assets/experience.svg" width="100%" alt="Palindrome Labs · Freelance Software Developer, Jun 2026 – Present, remote. I build Django REST APIs, tune MySQL reporting queries, and develop tools for document analysis and web search. Kodnest · Python Full Stack Development Intern, Feb – May 2026, remote. I traced API failures through logs, fixed SQL queries, and wrote unit and integration tests for Python modules. Infotact Solutions · Web Development Intern, Jul – Oct 2025, remote. I built React components and Express APIs, integrated language models, and deployed full-stack applications.">
+</picture>
+</p>
 
 ## Technical toolkit
 
-| Area | Technologies |
-| --- | --- |
-| **Languages** | Python, JavaScript, SQL, Java |
-| **Applied AI** | LangChain, Agno, OpenAI API, Hugging Face, Streamlit |
-| **Backend** | FastAPI, Django, Node.js, Express |
-| **Frontend** | React, HTML, CSS, Bootstrap |
-| **Data & tools** | MySQL, MongoDB, Git, Docker, Airflow, Vercel |
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/toolkit-mobile.svg">
+  <img src="./assets/toolkit.svg" width="100%" alt="Languages — Python, JavaScript, SQL, Java. Applied AI — LangChain, Agno, OpenAI API, Hugging Face, Streamlit. Backend — FastAPI, Django, Node.js, Express. Frontend — React, HTML, CSS, Bootstrap. Data &amp; tools — MySQL, MongoDB, Git, Docker, Airflow, Vercel">
+</picture>
+</p>
 
-## Education & recognition
+## Education &amp; recognition
+
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/milestones-mobile.svg">
+  <img src="./assets/milestones.svg" width="100%" alt="8.9/10 CGPA, Top 50 at Hack Karnataka, and the LeetCode 100-question badge.">
+</picture>
+</p>
 
 **B.E. in Computer Science and Engineering** · Class of 2026<br>
-Tontadarya College of Engineering, Gadag · **8.9/10 CGPA**
+Tontadarya College of Engineering, Gadag
 
-- Placed in the **Top 50 at Hack Karnataka** and earned a spot in the state-level **Manthan Business Plan Competition**.
-- Earned the [100-question badge on LeetCode](https://leetcode.com/u/jaydeepsg/).
-- Completed *AI Infrastructure and Operations Fundamentals* through NVIDIA on Coursera and *Data Structures and Algorithms* through Infosys Springboard.
+I was also selected for the state-level **Manthan Business Plan Competition**.
 
----
+**Certifications**
+
+- **NVIDIA** via Coursera · AI Infrastructure and Operations Fundamentals
+- **Infosys Springboard** · Data Structures and Algorithms
+
+<p>
+<a href="mailto:jaydeepsingh.work@gmail.com"><picture>
+  <source media="(max-width: 600px)" srcset="./assets/contact-mobile.svg">
+  <img src="./assets/contact.svg" width="100%" alt="Let’s work together. Available immediately in India and open to relocation.">
+</picture></a>
+</p>
 
 <p align="center">
-  <strong>Hiring for an applied AI, Python backend, or full-stack role?</strong><br>
-  <a href="mailto:jaydeepsingh.work@gmail.com">jaydeepsingh.work@gmail.com</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/jaydeep-singh-galhotra/">Connect on LinkedIn ↗</a>
+  <a href="mailto:jaydeepsingh.work@gmail.com"><strong>jaydeepsingh.work@gmail.com</strong></a><br>
+  <a href="https://www.linkedin.com/in/jaydeep-singh-galhotra/">LinkedIn ↗</a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/jaydeepsg/">LeetCode ↗</a>
 </p>
