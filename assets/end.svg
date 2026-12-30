@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 44" width="840" height="44">
+<title>End of profile</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+
+.trace{animation:travel 4s linear infinite}
+.star{animation:twinkle 5s ease-in-out infinite}
+.ring{animation:out 3s ease-out infinite}
+
+}
+
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes twinkle{0%,44%,100%{transform:scale(.1) rotate(-28deg);opacity:0}23%{transform:scale(1.25) rotate(10deg);opacity:1}}
+@keyframes out{0%{transform:scale(.7);opacity:0}12%{opacity:.9}86%,100%{transform:scale(2.2);opacity:0}}
+
+</style>
+<path d="M22 22H382M458 22H818" fill="none" stroke="#3faeab" stroke-opacity=".34" stroke-width="1.5"/>
+<g fill="none" stroke-linecap="round"><path class="trace" pathLength="100" d="M382 22H22" stroke="#32c3b3" stroke-width="6" stroke-dasharray="12 88" opacity=".24" style="animation-delay:-1s;animation-duration:5s"/><path class="trace" pathLength="100" d="M382 22H22" stroke="#32c3b3" stroke-width="2" stroke-dasharray="12 88" style="animation-delay:-1s;animation-duration:5s"/></g>
+
+<g fill="none" stroke-linecap="round"><path class="trace" pathLength="100" d="M458 22H818" stroke="#32c3b3" stroke-width="6" stroke-dasharray="12 88" opacity=".24" style="animation-delay:-1s;animation-duration:5s"/><path class="trace" pathLength="100" d="M458 22H818" stroke="#32c3b3" stroke-width="2" stroke-dasharray="12 88" style="animation-delay:-1s;animation-duration:5s"/></g>
+
+<path d="M405 12L393 22L405 32M426 4L414 40M435 12L447 22L435 32" fill="none" stroke="#1bb2a5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

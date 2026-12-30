@@ -1,5 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 277" width="460" height="277" role="img" aria-label="Two illustrative tests for the same deadline question">
 <title>Two illustrative tests for the same deadline question</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+
+.trace{animation:travel 4s linear infinite}
+.star{animation:twinkle 5s ease-in-out infinite}
+.ring{animation:out 3s ease-out infinite}
+.answer{animation:answer 4s ease-in-out infinite}
+}
+
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes twinkle{0%,44%,100%{transform:scale(.1) rotate(-28deg);opacity:0}23%{transform:scale(1.25) rotate(10deg);opacity:1}}
+@keyframes out{0%{transform:scale(.7);opacity:0}12%{opacity:.9}86%,100%{transform:scale(2.2);opacity:0}}
+@keyframes answer{0%,100%{transform:scaleX(.025);opacity:.1}38%,65%{transform:scaleX(1);opacity:.9}85%{transform:scaleX(1);opacity:.1}}
+</style>
 <defs>
 <radialGradient id="bg" cx="82%" cy="53%" r="77%"><stop stop-color="#79f8d9" stop-opacity=".19"/><stop offset=".63" stop-color="#122940" stop-opacity=".13"/><stop offset="1" stop-color="#050c17" stop-opacity="0"/></radialGradient>
 <linearGradient id="metal"><stop stop-color="#142335"/><stop offset=".14" stop-color="#607b8a"/><stop offset=".19" stop-color="#223949"/><stop offset=".7" stop-color="#060e1e"/><stop offset=".97" stop-color="#426170"/><stop offset="1" stop-color="#7495a9"/></linearGradient>
@@ -28,5 +42,9 @@
 <circle cx="31" cy="177" r="10" fill="#ffcb82" opacity=".13"/><circle cx="31" cy="177" r="5" fill="#ffcb82"/><text x="48" y="183" font-family="Arial,sans-serif" font-weight="700" font-size="20" text-anchor="start" fill="#ffcb82">Date missing</text>
 <text x="25" y="213" font-family="Arial,sans-serif" font-weight="500" font-size="19" text-anchor="start" fill="#b2c6d9">“Apply through the student portal.”</text>
 <text x="25" y="246" font-family="Arial,sans-serif" font-weight="700" font-size="21" text-anchor="start" fill="#f5f9ff">→  No deadline is given.</text>
+<g transform="translate(31 67)"><circle class="ring" r="7" fill="none" opacity="0" stroke="#73ffdf" stroke-width="1" style="animation-delay:0s;animation-duration:4s"/></g>
+<g transform="translate(25 148)"><path class="answer" style="animation-delay:0s" d="M0 0H97" stroke="#73ffdf" stroke-width="3" stroke-linecap="round"/></g>
+<g transform="translate(31 177)"><circle class="ring" r="7" fill="none" opacity="0" stroke="#ffce81" stroke-width="1" style="animation-delay:-2s;animation-duration:4s"/></g>
+<g transform="translate(25 258)"><path class="answer" style="animation-delay:-2s" d="M0 0H229" stroke="#ffce81" stroke-width="3" stroke-linecap="round"/></g>
 </g>
 </svg>

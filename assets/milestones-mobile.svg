@@ -1,5 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 136" width="460" height="136" role="img" aria-label="CGPA, Hack Karnataka and LeetCode">
 <title>CGPA, Hack Karnataka and LeetCode</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+
+.trace{animation:travel 4s linear infinite}
+.star{animation:twinkle 5s ease-in-out infinite}
+.ring{animation:out 3s ease-out infinite}
+.glint{animation:expand 5s ease-in-out infinite}
+}
+
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes twinkle{0%,44%,100%{transform:scale(.1) rotate(-28deg);opacity:0}23%{transform:scale(1.25) rotate(10deg);opacity:1}}
+@keyframes out{0%{transform:scale(.7);opacity:0}12%{opacity:.9}86%,100%{transform:scale(2.2);opacity:0}}
+@keyframes expand{0%,65%,100%{transform:scaleX(.16);opacity:.32}33%{transform:scaleX(1);opacity:1}}
+</style>
 <defs>
 <radialGradient id="bg" cx="82%" cy="53%" r="77%"><stop stop-color="#ffcb82" stop-opacity=".19"/><stop offset=".63" stop-color="#122940" stop-opacity=".13"/><stop offset="1" stop-color="#050c17" stop-opacity="0"/></radialGradient>
 <linearGradient id="metal"><stop stop-color="#142335"/><stop offset=".14" stop-color="#607b8a"/><stop offset=".19" stop-color="#223949"/><stop offset=".7" stop-color="#060e1e"/><stop offset=".97" stop-color="#426170"/><stop offset="1" stop-color="#7495a9"/></linearGradient>
@@ -30,5 +44,14 @@
 <path d="M306.6666666666667 26V106" fill="none" stroke="#375065" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" /><text x="383.3333333333333" y="44" font-family="Consolas,monospace" font-weight="700" font-size="12" text-anchor="middle" fill="#c3afff" letter-spacing="1.3">LEETCODE</text>
 <text x="383.3333333333333" y="83" font-family="Arial,sans-serif" font-weight="700" font-size="30" text-anchor="middle" fill="#f5f9ff">100</text>
 <text x="383.3333333333333" y="109" font-family="Arial,sans-serif" font-weight="500" font-size="15" text-anchor="middle" fill="#b2c6d9">Question badge</text>
+<g transform="translate(133.66666666666669 62)"><g transform="scale(0.47)"><path class="star" style="animation-delay:-0.0s" fill="#73ffdf" opacity="0" d="M0-27Q2-2 25 0Q2 2 0 27Q-2 2-25 0Q-2-2 0-27Z"/></g></g>
+<g transform="translate(19.66666666666667 82)"><g transform="scale(0.32)"><path class="star" style="animation-delay:-0.48s" fill="#73ffdf" opacity="0" d="M0-27Q2-2 25 0Q2 2 0 27Q-2 2-25 0Q-2-2 0-27Z"/></g></g>
+<g transform="translate(76.66666666666667 128)"><path class="glint" d="M-39 0H39" stroke-width="3" stroke-linecap="round" stroke="#73ffdf" style="animation-delay:0.0s"/></g>
+<g transform="translate(284.0 62)"><g transform="scale(0.47)"><path class="star" style="animation-delay:-1.6s" fill="#ffce81" opacity="0" d="M0-27Q2-2 25 0Q2 2 0 27Q-2 2-25 0Q-2-2 0-27Z"/></g></g>
+<g transform="translate(176.0 82)"><g transform="scale(0.32)"><path class="star" style="animation-delay:-2.08s" fill="#ffce81" opacity="0" d="M0-27Q2-2 25 0Q2 2 0 27Q-2 2-25 0Q-2-2 0-27Z"/></g></g>
+<g transform="translate(230.0 128)"><path class="glint" d="M-39 0H39" stroke-width="3" stroke-linecap="round" stroke="#ffce81" style="animation-delay:-1.67s"/></g>
+<g transform="translate(419.3333333333333 62)"><g transform="scale(0.47)"><path class="star" style="animation-delay:-3.2s" fill="#ceafff" opacity="0" d="M0-27Q2-2 25 0Q2 2 0 27Q-2 2-25 0Q-2-2 0-27Z"/></g></g>
+<g transform="translate(347.3333333333333 82)"><g transform="scale(0.32)"><path class="star" style="animation-delay:-3.68s" fill="#ceafff" opacity="0" d="M0-27Q2-2 25 0Q2 2 0 27Q-2 2-25 0Q-2-2 0-27Z"/></g></g>
+<g transform="translate(383.3333333333333 128)"><path class="glint" d="M-39 0H39" stroke-width="3" stroke-linecap="round" stroke="#ceafff" style="animation-delay:-3.34s"/></g>
 </g>
 </svg>

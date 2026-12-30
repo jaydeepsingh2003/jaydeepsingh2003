@@ -1,5 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 645" width="460" height="645" role="img" aria-label="Remote software development experience">
 <title>Remote software development experience</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+
+.trace{animation:travel 4s linear infinite}
+.star{animation:twinkle 5s ease-in-out infinite}
+.ring{animation:out 3s ease-out infinite}
+
+}
+
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes twinkle{0%,44%,100%{transform:scale(.1) rotate(-28deg);opacity:0}23%{transform:scale(1.25) rotate(10deg);opacity:1}}
+@keyframes out{0%{transform:scale(.7);opacity:0}12%{opacity:.9}86%,100%{transform:scale(2.2);opacity:0}}
+
+</style>
 <defs>
 <radialGradient id="bg" cx="82%" cy="53%" r="77%"><stop stop-color="#79f8d9" stop-opacity=".19"/><stop offset=".63" stop-color="#122940" stop-opacity=".13"/><stop offset="1" stop-color="#050c17" stop-opacity="0"/></radialGradient>
 <linearGradient id="metal"><stop stop-color="#142335"/><stop offset=".14" stop-color="#607b8a"/><stop offset=".19" stop-color="#223949"/><stop offset=".7" stop-color="#060e1e"/><stop offset=".97" stop-color="#426170"/><stop offset="1" stop-color="#7495a9"/></linearGradient>
@@ -39,5 +53,9 @@
 <text x="51" y="551" font-family="Arial,sans-serif" font-weight="500" font-size="18" text-anchor="start" fill="#b2c6d9">I built React components and Express APIs,</text>
 <text x="51" y="575" font-family="Arial,sans-serif" font-weight="500" font-size="18" text-anchor="start" fill="#b2c6d9">integrated language models, and deployed</text>
 <text x="51" y="599" font-family="Arial,sans-serif" font-weight="500" font-size="18" text-anchor="start" fill="#b2c6d9">full-stack applications.</text>
+<g fill="none" stroke-linecap="round"><path class="trace" pathLength="100" d="M27 456V38" stroke="#73ffdf" stroke-width="7.199999999999999" stroke-dasharray="9 91" opacity=".24" style="animation-delay:0s;animation-duration:6s"/><path class="trace" pathLength="100" d="M27 456V38" stroke="#73ffdf" stroke-width="2.4" stroke-dasharray="9 91" style="animation-delay:0s;animation-duration:6s"/></g>
+<g transform="translate(27 38)"><circle class="ring" r="8" fill="none" opacity="0" stroke="#73ffdf" stroke-width="1" style="animation-delay:-0.36s;animation-duration:3s"/></g>
+<g transform="translate(27 247)"><circle class="ring" r="8" fill="none" opacity="0" stroke="#91e6ff" stroke-width="1" style="animation-delay:-3.36s;animation-duration:3s"/></g>
+<g transform="translate(27 456)"><circle class="ring" r="8" fill="none" opacity="0" stroke="#ceafff" stroke-width="1" style="animation-delay:-0.36s;animation-duration:3s"/></g>
 </g>
 </svg>

@@ -1,6 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="134" height="36" viewBox="0 0 134 36">
   <title>Repositories</title>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+
+.trace{animation:travel 4s linear infinite}
+.star{animation:twinkle 5s ease-in-out infinite}
+.ring{animation:out 3s ease-out infinite}
+.nod{animation:nod 5.2s ease-in-out infinite;animation-delay:-2.6s}
+}
+
+@keyframes travel{to{stroke-dashoffset:-100}}
+@keyframes twinkle{0%,44%,100%{transform:scale(.1) rotate(-28deg);opacity:0}23%{transform:scale(1.25) rotate(10deg);opacity:1}}
+@keyframes out{0%{transform:scale(.7);opacity:0}12%{opacity:.9}86%,100%{transform:scale(2.2);opacity:0}}
+@keyframes nod{0%,32%,100%{transform:translateY(0)}14%{transform:translateY(-3px)}}
+</style>
   <rect x=".5" y=".5" width="133" height="35" rx="8" fill="#0a1721" stroke="#2a424e"/>
-  <g transform="translate(12 8.5) scale(.79)" stroke="#7ef5d8" color="#7ef5d8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h14v14H6a2 2 0 0 0 0 4h14M18 17v4M8 7h7M8 10h4"/></g>
+  <g class="nod"><g transform="translate(12 8.5) scale(.79)" stroke="#7ef5d8" color="#7ef5d8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h14v14H6a2 2 0 0 0 0 4h14M18 17v4M8 7h7M8 10h4"/></g></g>
   <text x="37" y="23" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ecf7fa">Repositories</text>
+<g fill="none" stroke-linecap="round"><path class="trace" pathLength="100" d="M10 1H124Q133 1 133 10V26Q133 35 124 35H10Q1 35 1 26V10Q1 1 10 1Z" stroke="#73ffdf" stroke-width="3.9000000000000004" stroke-dasharray="9 91" opacity=".24" style="animation-delay:-2.6s;animation-duration:5.2s"/><path class="trace" pathLength="100" d="M10 1H124Q133 1 133 10V26Q133 35 124 35H10Q1 35 1 26V10Q1 1 10 1Z" stroke="#73ffdf" stroke-width="1.3" stroke-dasharray="9 91" style="animation-delay:-2.6s;animation-duration:5.2s"/></g>
 </svg>
